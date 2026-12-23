@@ -39,6 +39,8 @@ npx skills@latest add yushi-javatoai/cursor-pstack-zh-CN
 
 本仓库按内容刷新方式同步上游，不同步上游 Git 历史或仓库管理状态。翻译规则见 [`.skills/translate-skill/SKILL.md`](./.skills/translate-skill/SKILL.md)。
 
+上游更新由一个 Qoder 自动化任务每天 08:00（Asia/Shanghai）检查：上游 `pstack/` 有新提交时，自动翻译变更、运行校验并提交到 `main`，同步记录写在 [SYNC.md](./SYNC.md)。
+
 翻译策略是 **skill-guided content localization**：把上游 `cursor/plugins` 的 `pstack/` 当作英文内容来源，只翻译自然语言说明，保留目录名、skill name、playbook 名称、principle 名称、frontmatter key、命令、代码块、路径、URL、package/tool/API identifiers、模型 slug 和行为关键 labels。中文以自然、准确、一致、可执行为标准，不逐字直译，也不为了口语化而省略工作流约束。用户可见的安装路径统一保持为 `yushi-javatoai/cursor-pstack-zh-CN`。
 
 遇到生硬直译、中英混杂或难懂的 AI 输出，欢迎直接开 issue 给出原文和使用场景，不需要先提出完整译法。想请求翻译术语或认领翻译 PR，先读[贡献指南](./CONTRIBUTING.md)；已请求与已决定的译法记录在[翻译术语表](./TRANSLATION-GLOSSARY.md)。
