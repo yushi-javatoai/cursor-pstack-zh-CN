@@ -39,7 +39,7 @@
 | **只认真实证据** | 验证 skill 像用户一样驱动真实应用并留证（`verify: pass`、`evidence: captured`）；形式化验证用 TLA+ / Lean 4；每个测出的数字都要解释得出。 |
 | **为你省着写** | 目标不是最大化代码行数，而是写得更少、质量更高：`Laziness Protocol`、Comment Sicko 删注释、`/unslop` 去掉 AI 味。 |
 | **简体中文** | 117 个说明性 Markdown 文件全部中译；行为关键内容（skill / playbook / principle 名称、命令、代码块、协议字符串、代码与测试夹具）与上游保持一致。 |
-| **每日自动同步上游** | Qoder 自动化任务每天 08:00（Asia/Shanghai）检查 `cursor/plugins` 的 `pstack/`，有新提交就自动翻译、校验并推送到 `main`，记录在 [SYNC.md](./SYNC.md)。 |
+| **每日自动同步上游** |  自动化任务每天 08:00（Asia/Shanghai）检查 `cursor/plugins` 的 `pstack/`，有新提交就自动翻译、校验并推送到 `main`，记录在 [SYNC.md](./SYNC.md)。 |
 
 > 觉得不错？先点个 Star 收藏，再慢慢往下读；上游有新提交时这里会自动翻译并同步，随时回来核对 ↓
 
