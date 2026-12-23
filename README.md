@@ -110,7 +110,7 @@ pstack 指南里的插画（原图来自上游 [`docs/guide/images/`](https://gi
 
 本仓库按内容刷新方式同步上游，不同步上游 Git 历史或仓库管理状态。翻译规则见 [`.skills/translate-skill/SKILL.md`](./.skills/translate-skill/SKILL.md)。
 
-上游更新由一个 Qoder 自动化任务每天 08:00（Asia/Shanghai）检查：上游 `pstack/` 有新提交时，自动翻译变更、运行校验并提交到 `main`，同步记录写在 [SYNC.md](./SYNC.md)。
+上游更新由一个自动化任务每天 08:00（Asia/Shanghai）检查：上游 `pstack/` 有新提交时，自动翻译变更、运行校验并提交到 `main`，同步记录写在 [SYNC.md](./SYNC.md)。
 
 翻译策略是 **skill-guided content localization**：把上游 `cursor/plugins` 的 `pstack/` 当作英文内容来源，只翻译自然语言说明，保留目录名、skill name、playbook 名称、principle 名称、frontmatter key、命令、代码块、路径、URL、package/tool/API identifiers、模型 slug 和行为关键 labels。中文以自然、准确、一致、可执行为标准，不逐字直译，也不为了口语化而省略工作流约束。用户可见的安装路径统一保持为 `yushi-javatoai/cursor-pstack-zh-CN`。
 
