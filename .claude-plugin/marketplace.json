@@ -1,0 +1,25 @@
+{
+  "name": "pstack-zh",
+  "owner": {
+    "name": "yushi-javatoai",
+    "url": "https://github.com/yushi-javatoai"
+  },
+  "description": "Lauren Tan（poteto）的 pstack：严谨的 agent 工程工作流，以可安装的 Claude Code plugin 形式提供简体中文本地化版本。",
+  "plugins": [
+    {
+      "name": "pstack",
+      "source": "./",
+      "description": "想走得快，先往深处走。pstack 帮你写更少、但质量更高的代码：严谨的 agent 工作流，让你能放心并行。",
+      "category": "developer-tools",
+      "keywords": [
+        "pstack",
+        "poteto-mode",
+        "workflow",
+        "principles",
+        "agent-style",
+        "subagents",
+        "unslop"
+      ]
+    }
+  ]
+}
