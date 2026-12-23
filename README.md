@@ -16,6 +16,7 @@
   <a href="./SYNC.md"><img src="https://img.shields.io/badge/auto%20sync-daily%2008%3A00%20UTC%2B8-2ea44f?style=flat-square" alt="Auto sync: daily 08:00 UTC+8" /></a>
   <img src="https://img.shields.io/badge/lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-e67e22?style=flat-square" alt="简体中文" />
   <a href="./dsh-plugin/README.md"><img src="https://img.shields.io/badge/dsh-@yushi--javatoai%2Fdsh--pstack--zh-8957e5?style=flat-square" alt="dsh plugin: @yushi-javatoai/dsh-pstack-zh" /></a>
+  <a href="https://github.com/yushi-javatoai/cursor-pstack-zh-CN/stargazers"><img src="https://img.shields.io/github/stars/yushi-javatoai/cursor-pstack-zh-CN?style=flat-square&color=FAC94A" alt="GitHub Stars" /></a>
 </p>
 
 <p align="center">
@@ -39,6 +40,14 @@
 | **为你省着写** | 目标不是最大化代码行数，而是写得更少、质量更高：`Laziness Protocol`、Comment Sicko 删注释、`/unslop` 去掉 AI 味。 |
 | **简体中文** | 117 个说明性 Markdown 文件全部中译；行为关键内容（skill / playbook / principle 名称、命令、代码块、协议字符串、代码与测试夹具）与上游保持一致。 |
 | **每日自动同步上游** | Qoder 自动化任务每天 08:00（Asia/Shanghai）检查 `cursor/plugins` 的 `pstack/`，有新提交就自动翻译、校验并推送到 `main`，记录在 [SYNC.md](./SYNC.md)。 |
+
+> 觉得不错？先点个 Star 收藏，再慢慢往下读；上游有新提交时这里会自动翻译并同步，随时回来核对 ↓
+
+<p align="left">
+  <a href="https://github.com/yushi-javatoai/cursor-pstack-zh-CN/stargazers" target="_blank">
+    <img src="./assets/star-cta-support.png" alt="觉得有帮助的话，顺手点个 Star 支持一下" width="1100" />
+  </a>
+</p>
 
 ## 这是 poteto 的 pstack
 
@@ -415,3 +424,9 @@ pstack 还随附一个休眠的 [benny automation 包](./automations/benny/)。b
 ### 许可
 
 MIT。见 [LICENSE](./LICENSE)（上游原文）与 [LICENSE.zh-CN.md](./LICENSE.zh-CN.md)（非官方中文译本）。上游版权归 Lauren Tan 所有。
+
+---
+
+<p align="center">
+  <sub>如果这些中文 skill 帮你写出了更好的代码，<a href="https://github.com/yushi-javatoai/cursor-pstack-zh-CN/stargazers" target="_blank">欢迎点一个 Star</a>。</sub>
+</p>
