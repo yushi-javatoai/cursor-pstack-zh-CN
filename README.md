@@ -1,8 +1,54 @@
-# pstack（简体中文版）
+<p align="center">
+  <img src="./assets/logo.png" alt="pstack Logo：poteto 的卡通头像" width="132" />
+</p>
 
-[Lauren Tan](https://x.com/poteto) 的 [`pstack`](https://github.com/cursor/plugins/tree/main/pstack)（位于 [`cursor/plugins`](https://github.com/cursor/plugins) 仓库）：第三方简体中文本地化，非官方仓库。这些是他在 Cursor 每天用来交付高质量代码的同一套 skill：想走得快，先往深处走。pstack 帮你写得更少，但代码质量更高。
+<h1 align="center">pstack（简体中文版）</h1>
 
-本仓库**定期同步上游**，并额外支持 DeepSeek Harness（dsh）插件安装，安装后以 `/zh-<name>` 调用任意 skill（上游没有的能力，详见 [`dsh-plugin/README.md`](./dsh-plugin/README.md)）。
+<p align="center">
+  <strong>想走得快，先往深处走。</strong><br />
+  <a href="https://x.com/poteto">Lauren Tan（poteto）</a> 的 agent 工程工作流
+  <a href="https://github.com/cursor/plugins/tree/main/pstack">pstack</a>（位于 <a href="https://github.com/cursor/plugins">cursor/plugins</a>）的第三方简体中文本地化，非官方仓库。
+</p>
+
+<p align="center">
+  <a href="./LICENSE"><img src="https://img.shields.io/github/license/yushi-javatoai/cursor-pstack-zh-CN?style=flat-square" alt="License: MIT" /></a>
+  <a href="https://github.com/cursor/plugins/tree/main/pstack"><img src="https://img.shields.io/badge/upstream-pstack%20v0.15.51-2f81f7?style=flat-square" alt="Upstream: cursor/plugins pstack v0.15.51" /></a>
+  <a href="./SYNC.md"><img src="https://img.shields.io/badge/auto%20sync-daily%2008%3A00%20UTC%2B8-2ea44f?style=flat-square" alt="Auto sync: daily 08:00 UTC+8" /></a>
+  <img src="https://img.shields.io/badge/lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-e67e22?style=flat-square" alt="简体中文" />
+  <a href="./dsh-plugin/README.md"><img src="https://img.shields.io/badge/dsh-@yushi--javatoai%2Fdsh--pstack--zh-8957e5?style=flat-square" alt="dsh plugin: @yushi-javatoai/dsh-pstack-zh" /></a>
+</p>
+
+<p align="center">
+  <img src="./docs/guide/images/router.jpg" alt="上游指南插画：一名调度员扳动 /poteto-mode 拉杆，把轨道手摇车上的机器人引向亮着灯的闸口，上方是 /poteto-mode 发车板，写着 BUG FIX、FEATURE 和 INVESTIGATION。" width="860" /><br />
+  <sub>上游指南原图：扳动 <code>/poteto-mode</code> 拉杆的调度员，是贯穿 pstack 插画的主角（也是本仓库 Logo 里的同一角色）。</sub>
+</p>
+
+本仓库是 **poteto（Lauren Tan）的 pstack** 的简体中文本地化：这些是她在 Cursor 每天用来交付高质量代码的同一套 skill，帮你写得更少、质量更高。全部说明已中译，skill 名、playbook 名、principle 名、命令与代码保持原样。
+
+本仓库**每天 08:00（Asia/Shanghai）自动检查并同步上游**（见 [SYNC.md](./SYNC.md)），并额外支持 DeepSeek Harness（dsh）插件安装，安装后以 `/zh-<name>` 调用任意 skill（上游没有的能力，详见 [`dsh-plugin/README.md`](./dsh-plugin/README.md)）。
+
+## 一眼看懂 pstack
+
+| 看点 | 说明 |
+| --- | --- |
+| **1 个入口，22 个 playbook** | 用 [`/poteto-mode`](./skills/poteto-mode/SKILL.md) 开头，它把任务匹配到一个 playbook（Bug fix、Feature、Refactoring、Perf issue、Hillclimb、Shipping、Autopilot 等），把步骤复制进 todo 列表，并按步骤路由到其他 skill。 |
+| **60 个 skill** | 理解（`/how`、`/why`、`/teach`、`/recall`）、设计（`/architect`、`/arena`、`/swarm`、`/interrogate`）、构建（`/tdd`、`/unslop`、`/no-comments`）、验证（`/create-verification-skill`、`/statechart`、`/benchmark-checklist`）等。 |
+| **24 条原则** | `Laziness Protocol`、`Prove It Works`、`Subtract Before You Add`、`Test Behavior, Not Implementation` 等，每条一个 skill；任务中途报出名称就能纠偏。 |
+| **多模型并行与对抗评审** | `/arena`、`/swarm`、`/interrogate` 把同一任务派给不同模型（默认面板 Fable 5.2 / Opus 5.5 / Gemini 4 Neon）的 subagent 竞速或互相攻破，只保留被证据证实的结论。 |
+| **只认真实证据** | 验证 skill 像用户一样驱动真实应用并留证（`verify: pass`、`evidence: captured`）；形式化验证用 TLA+ / Lean 4；每个测出的数字都要解释得出。 |
+| **为你省着写** | 目标不是最大化代码行数，而是写得更少、质量更高：`Laziness Protocol`、Comment Sicko 删注释、`/unslop` 去掉 AI 味。 |
+| **简体中文** | 117 个说明性 Markdown 文件全部中译；行为关键内容（skill / playbook / principle 名称、命令、代码块、协议字符串、代码与测试夹具）与上游保持一致。 |
+| **每日自动同步上游** | Qoder 自动化任务每天 08:00（Asia/Shanghai）检查 `cursor/plugins` 的 `pstack/`，有新提交就自动翻译、校验并推送到 `main`，记录在 [SYNC.md](./SYNC.md)。 |
+
+## 这是 poteto 的 pstack
+
+> 我是 [poteto](https://x.com/poteto)。我不是总裁也不是 CEO，但我在 Meta、Netflix 和 Cursor 处理过数百万行代码。我还在 React 核心团队，参与构建和维护 React Compiler。
+>
+> 想走得快，先往深处走。
+
+- **作者**：Lauren Tan（[@poteto](https://x.com/poteto)），React 核心团队成员，参与构建和维护 React Compiler
+- **上游**：[`cursor/plugins`](https://github.com/cursor/plugins) 的 [`pstack/`](https://github.com/cursor/plugins/tree/main/pstack)（MIT，© 2026 Lauren Tan）
+- **本仓库**：非官方简体中文本地化，由 [yushi-javatoai](https://github.com/yushi-javatoai) 维护；只翻译说明文字，不改变 pstack 的设计、行为与署名
 
 ## 30 秒安装
 
@@ -30,6 +76,22 @@ npx skills@latest add yushi-javatoai/cursor-pstack-zh-CN
 安装完成后，先运行 [`/setup-pstack`](./skills/setup-pstack/SKILL.md) 选择模型与推理预算，再用 [`/poteto-mode`](./skills/poteto-mode/SKILL.md) 开始工作。
 
 > Cursor 内置市场里的 `/add-plugin pstack` 安装的是上游英文原版。中文版请走上面的 Claude Code marketplace、dsh 或 skills.sh 安装路线。在 Claude Code 里，插件命令带 `pstack:` 前缀，例如 `/poteto-mode` 写作 `/pstack:poteto-mode`，其余名称映射见 [Claude Code 适配文档](./docs/harness/claude-code.md)。
+
+## 插画里的 pstack
+
+pstack 指南里的插画（原图来自上游 [`docs/guide/images/`](https://github.com/cursor/plugins/tree/main/pstack/docs/guide/images)）把工作流画成了工厂里的日常，每张对应指南的一章：
+
+| | |
+| :---: | :---: |
+| <img src="./docs/guide/images/understanding.jpg" alt="一名侦探拿着放大镜研究机器蓝图，机器人们跑去取案卷；她身后的证据板把 /how 和 /why 下的线索连在一起。" width="420" /><br />**先理解再动手**：`/how`、`/why`、`/teach`、`/recall`<br />[指南第 3 章：理解代码](./docs/guide/03-understand.md) | <img src="./docs/guide/images/design.jpg" alt="三个机器人各自在桌前绘制相互竞争的桥梁模型，上方分别是 /architect、/arena 和 /interrogate 面板，一个拿着写字板的评审机器人抱着怀疑的态度检查。" width="420" /><br />**设计多方案竞争**：`/architect`、`/arena`、`/swarm`、`/interrogate`<br />[指南第 4 章：设计改动](./docs/guide/04-design.md) |
+| <img src="./docs/guide/images/verification.jpg" alt="一架原型飞机飞过真实的测试航线，她用秒表计时，机器人负责拍摄并按清单核对整趟运行；终端显示 verify: pass, evidence: captured。" width="420" /><br />**只认真实证据**：验证 skill、形式化验证、`/benchmark-checklist`<br />[指南第 6 章：验证并交付](./docs/guide/06-verify-and-ship.md) | <img src="./docs/guide/images/overnight.jpg" alt="她在门口挥手道晚安，机器人让工厂继续运转，其中一个在 BUILD LOOP ACTIVE 标牌下更新墙上的 DECISION LOG 看板。" width="420" /><br />**你睡觉它跑活**：`/loop`、决策日志、autopilot 与 automations<br />[指南第 7 章：在你睡觉时跑活](./docs/guide/07-overnight.md) |
+
+<p align="center">
+  <img src="./docs/guide/images/recipes.jpg" alt="她品尝一道做好的菜，机器人们正照着一本食谱盒做饭，吧台上方钉着写有 /how、/tdd 和 /loop 的卡片。" width="420" /><br />
+  <sub><strong>照抄 prompt 与避坑</strong>：<code>/how</code>、<code>/tdd</code>、<code>/loop</code>，见 <a href="./docs/guide/10-recipes-and-pitfalls.md">指南第 10 章</a></sub>
+</p>
+
+更多章节见 [pstack 指南](./docs/guide/README.md)（共 10 章，已全部中译）。
 
 ## 关于这个中文版
 
